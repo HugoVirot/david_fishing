@@ -1,0 +1,40 @@
+body {
+  margin-top: 100px;
+}
+
+.carousel {
+  width: 100vw;
+  border: 2px solid black;
+}
+
+@media screen and (max-width: 768px) {
+  .carousel img {
+    aspect-ratio: 2/3;
+    object-fit: cover;
+  }
+}
+
+#firstCaption {
+  color: #0c5e9c;
+}
+
+nav {
+  background-color: #0c5e9c !important;
+  color: white !important;
+  height: 70px;
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-out;
+}
+
+.animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#div {
+  height: 500vh;
+}
