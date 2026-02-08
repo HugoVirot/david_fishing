@@ -1,5 +1,6 @@
 body {
   margin-top: 100px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 .carousel {
@@ -17,6 +18,30 @@ body {
 #firstCaption {
   color: #0c5e9c;
 }
+
+h2 {
+  position: relative;
+  display: inline-block;
+  /* permet de centrer la bordure */
+  margin: 0 auto;
+  text-align: center;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 200px;
+  /* longueur de la petite bordure */
+  height: 3px;
+  /* épaisseur */
+  background: #0c5e9c;
+  /* couleur */
+  margin: 30px auto 0;
+  /* espace au-dessus + centrage */
+  border-radius: 2px;
+  /* optionnel : arrondi */
+}
+
 
 nav {
   background-color: #0c5e9c !important;
@@ -37,4 +62,42 @@ nav {
 
 #div {
   height: 500vh;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-image: none;
+}
+
+.carousel-control-prev-icon {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23ffffff' viewBox='0 0 16 16'%3E%3Cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L6.707 7l4.647 4.646a.5.5 0 0 1-.708.708l-5-5a.5.5 0 0 1 0-.708l5-5a.5.5 0 0 1 .708 0z'/%3E%3C/svg%3E");
+  mask-size: contain;
+  background-color: black;
+}
+
+.carousel-control-next-icon {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23ffffff' viewBox='0 0 16 16'%3E%3Cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l5 5a.5.5 0 0 1 0 .708l-5 5a.5.5 0 1 1-.708-.708L9.293 7 4.646 2.354a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E");
+  mask-size: contain;
+  background-color: black;
+}
+
+#quisommesnous img {
+  width: 20vw
+}
+
+@media screen and (max-width: 768px) {
+  #quisommesnous img {
+    width: 50vw;
+  }
+}
+
+#nosproduits img {
+  width: 15vw
+}
+
+@media screen and (max-width: 768px) {
+  #nosproduits img {
+    width: 50vw;
+    margin: 30px
+  }
 }
